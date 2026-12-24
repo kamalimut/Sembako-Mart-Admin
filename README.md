@@ -6,6 +6,7 @@ Versi demo statis untuk GitHub Pages. Tidak memerlukan PHP, MySQL, XAMPP, atau s
 Buka `index.html` di browser, atau aktifkan GitHub Pages dari Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
 
 ## Fitur demo
+- Toko: beranda, katalog, detail, keranjang, checkout, riwayat, struk (menu "Petugas" membuka panel admin)
 - Dashboard ringkasan
 - Data barang (tambah, ubah, hapus, pencarian)
 - Kategori dan pemasok
